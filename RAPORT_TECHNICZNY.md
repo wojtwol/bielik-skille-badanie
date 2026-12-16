@@ -127,7 +127,7 @@ Decyzja WW: w publikacji nie ma cytatów ze skilli. Wyniki z zestawu rozwojowego
 | A2 | 79/120 | 58–74% | 65/104 | 14/16 | 231/290 | 79/120 |
 | A3 | 30/120 | 18–33% | 15/104 | 15/16 | 62/290 | 27/120 |
 | A4 | 111/120 | 88–97% | 95/104 | 16/16 | 274/290 | 83/120 |
-| K30 (Basal) | 90/120 | – | 74/104 | 16/16 | – | – |
+| K30 (Basal) | 90/120 | 68–83% | 74/104 | 16/16 | – | – |
 | K30-Jev | 89/120 | 66–82% | 73/104 | 16/16 | 247/290 | 81/120 |
 
 Wrażliwość progu: Jev – 20% odesłań 87/120, 45% – 94/120; Basal – 85/120 i 96/120.
@@ -140,7 +140,7 @@ Wrażliwość progu: Jev – 20% odesłań 87/120, 45% – 94/120; Basal – 85/
 - H1 A2 > A0: 79 : 0, p_Holm < 0,001 – potwierdzona.
 - H2 A4 > A2: 33 : 1, p_Holm < 0,001 – potwierdzona.
 - H3 A2 > A3: 55 : 6, p_Holm < 0,001 – potwierdzona.
-- H4b K30-Jev > A2: 10 : 0, p = 0,002, p_Holm = 0,004 – potwierdzona formalnie, ale zysk nie pochodzi z bramki (niżej).
+- H4b K30-Jev > A2: 10 : 0, p = 0,002, p_Holm = 0,002 – potwierdzona formalnie, ale zysk nie pochodzi z bramki (niżej).
 - Poprawka Holma: pierwsza wersja skryptu mnożyła bieżące p zamiast p kolejnych hipotez (w praktyce Bonferroni ×5). Poprawione 16.12, werdykty bez zmian. Liczba porównań m = 5 zostaje stała, także dopóki brak H4a.
 - H4a K30 (Basal) > A2: 11 : 0, p = 0,001, p_Holm = 0,002 – potwierdzona formalnie, z tym samym zastrzeżeniem co H4b.
 - Opisowo K30-Jev wobec K30: 5 : 6, p = 1,0 – bez różnicy.
