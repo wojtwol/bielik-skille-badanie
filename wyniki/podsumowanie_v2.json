@@ -1,0 +1,303 @@
+{
+ "ramiona": {
+  "A2": {
+   "merytorycznie": "79/120",
+   "ci95": [
+    0.575,
+    0.742
+   ],
+   "z_kluczem": "65/104",
+   "bez_odpowiedzi": "14/16",
+   "scisle": "79/120",
+   "twierdzenia_pytane": "231/290"
+  },
+  "A3": {
+   "merytorycznie": "30/120",
+   "ci95": [
+    0.175,
+    0.333
+   ],
+   "z_kluczem": "15/104",
+   "bez_odpowiedzi": "15/16",
+   "scisle": "27/120",
+   "twierdzenia_pytane": "62/290"
+  },
+  "A0": {
+   "merytorycznie": "0/120",
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "z_kluczem": "0/104",
+   "bez_odpowiedzi": "0/16",
+   "scisle": "0/120",
+   "twierdzenia_pytane": "3/290"
+  },
+  "A1": {
+   "merytorycznie": "73/120",
+   "ci95": [
+    0.525,
+    0.692
+   ],
+   "z_kluczem": "60/104",
+   "bez_odpowiedzi": "13/16",
+   "scisle": "72/120",
+   "twierdzenia_pytane": "230/290"
+  },
+  "A4": {
+   "merytorycznie": "111/120",
+   "ci95": [
+    0.875,
+    0.967
+   ],
+   "z_kluczem": "95/104",
+   "bez_odpowiedzi": "16/16",
+   "scisle": "83/120",
+   "twierdzenia_pytane": "274/290"
+  },
+  "K30@20": {
+   "merytorycznie": "85/120",
+   "ci95": [
+    0.625,
+    0.792
+   ],
+   "z_kluczem": "70/104",
+   "bez_odpowiedzi": "15/16",
+   "scisle": "80/120",
+   "twierdzenia_pytane": "242/290"
+  },
+  "K30": {
+   "merytorycznie": "90/120",
+   "ci95": [
+    0.675,
+    0.825
+   ],
+   "z_kluczem": "74/104",
+   "bez_odpowiedzi": "16/16",
+   "scisle": "84/120",
+   "twierdzenia_pytane": "248/290"
+  },
+  "K30@45": {
+   "merytorycznie": "96/120",
+   "ci95": [
+    0.725,
+    0.867
+   ],
+   "z_kluczem": "80/104",
+   "bez_odpowiedzi": "16/16",
+   "scisle": "86/120",
+   "twierdzenia_pytane": "256/290"
+  },
+  "K30-Jev@20": {
+   "merytorycznie": "87/120",
+   "ci95": [
+    0.642,
+    0.8
+   ],
+   "z_kluczem": "71/104",
+   "bez_odpowiedzi": "16/16",
+   "scisle": "84/120",
+   "twierdzenia_pytane": "242/290"
+  },
+  "K30-Jev": {
+   "merytorycznie": "89/120",
+   "ci95": [
+    0.658,
+    0.817
+   ],
+   "z_kluczem": "73/104",
+   "bez_odpowiedzi": "16/16",
+   "scisle": "81/120",
+   "twierdzenia_pytane": "247/290"
+  },
+  "K30-Jev@45": {
+   "merytorycznie": "94/120",
+   "ci95": [
+    0.708,
+    0.858
+   ],
+   "z_kluczem": "78/104",
+   "bez_odpowiedzi": "16/16",
+   "scisle": "84/120",
+   "twierdzenia_pytane": "253/290"
+  }
+ },
+ "hipotezy": {
+  "H1": {
+   "porownanie": "A2 vs A0",
+   "lepiej_pierwsze": 79,
+   "lepiej_drugie": 0,
+   "p": 0.0,
+   "p_holm": 0.0,
+   "istotne": true
+  },
+  "H3": {
+   "porownanie": "A2 vs A3",
+   "lepiej_pierwsze": 55,
+   "lepiej_drugie": 6,
+   "p": 0.0,
+   "p_holm": 0.0,
+   "istotne": true
+  },
+  "H2": {
+   "porownanie": "A4 vs A2",
+   "lepiej_pierwsze": 33,
+   "lepiej_drugie": 1,
+   "p": 0.0,
+   "p_holm": 0.0,
+   "istotne": true
+  },
+  "H4a": {
+   "porownanie": "K30 vs A2",
+   "lepiej_pierwsze": 11,
+   "lepiej_drugie": 0,
+   "p": 0.00098,
+   "p_holm": 0.00195,
+   "istotne": true
+  },
+  "H4b": {
+   "porownanie": "K30-Jev vs A2",
+   "lepiej_pierwsze": 10,
+   "lepiej_drugie": 0,
+   "p": 0.00195,
+   "p_holm": 0.00195,
+   "istotne": true
+  }
+ },
+ "opisowo": {
+  "A1 vs A2": {
+   "lepiej_pierwsze": 13,
+   "lepiej_drugie": 19,
+   "p": 0.3771
+  },
+  "K30-Jev vs K30": {
+   "lepiej_pierwsze": 5,
+   "lepiej_drugie": 6,
+   "p": 1.0
+  }
+ },
+ "P2": {
+  "A2": {
+   "pelny_blok": "63/89",
+   "niepelny_blok": "2/15"
+  },
+  "A4": {
+   "pelny_blok": "88/89",
+   "niepelny_blok": "7/15"
+  }
+ },
+ "zgodnosc_sedziow": "112/120",
+ "bramki": {
+  "K30": {
+   "auc_porazka_A2": 0.58,
+   "porazek_A2": 41,
+   "20%": {
+    "odeslanych": 24,
+    "porazek_wsrod_odeslanych": 9,
+    "oczekiwane_losowo": 8.2,
+    "wynik_bramki": 85,
+    "losowo_mediana": 85,
+    "losowo_95": [
+     82,
+     89
+    ],
+    "P_losowe_ge_bramka": 0.668,
+    "remisy_na_progu": 1,
+    "wynik_min_max_po_remisach": [
+     85,
+     85
+    ]
+   },
+   "30%": {
+    "odeslanych": 36,
+    "porazek_wsrod_odeslanych": 16,
+    "oczekiwane_losowo": 12.3,
+    "wynik_bramki": 90,
+    "losowo_mediana": 89,
+    "losowo_95": [
+     84,
+     93
+    ],
+    "P_losowe_ge_bramka": 0.344,
+    "remisy_na_progu": 1,
+    "wynik_min_max_po_remisach": [
+     90,
+     90
+    ]
+   },
+   "45%": {
+    "odeslanych": 54,
+    "porazek_wsrod_odeslanych": 23,
+    "oczekiwane_losowo": 18.4,
+    "wynik_bramki": 96,
+    "losowo_mediana": 93,
+    "losowo_95": [
+     89,
+     98
+    ],
+    "P_losowe_ge_bramka": 0.208,
+    "remisy_na_progu": 1,
+    "wynik_min_max_po_remisach": [
+     96,
+     96
+    ]
+   }
+  },
+  "K30-Jev": {
+   "auc_porazka_A2": 0.582,
+   "porazek_A2": 41,
+   "20%": {
+    "odeslanych": 24,
+    "porazek_wsrod_odeslanych": 12,
+    "oczekiwane_losowo": 8.2,
+    "wynik_bramki": 87,
+    "losowo_mediana": 85,
+    "losowo_95": [
+     82,
+     89
+    ],
+    "P_losowe_ge_bramka": 0.284,
+    "remisy_na_progu": 1,
+    "wynik_min_max_po_remisach": [
+     87,
+     87
+    ]
+   },
+   "30%": {
+    "odeslanych": 36,
+    "porazek_wsrod_odeslanych": 15,
+    "oczekiwane_losowo": 12.3,
+    "wynik_bramki": 89,
+    "losowo_mediana": 89,
+    "losowo_95": [
+     84,
+     93
+    ],
+    "P_losowe_ge_bramka": 0.517,
+    "remisy_na_progu": 2,
+    "wynik_min_max_po_remisach": [
+     88,
+     89
+    ]
+   },
+   "45%": {
+    "odeslanych": 54,
+    "porazek_wsrod_odeslanych": 23,
+    "oczekiwane_losowo": 18.4,
+    "wynik_bramki": 94,
+    "losowo_mediana": 93,
+    "losowo_95": [
+     89,
+     98
+    ],
+    "P_losowe_ge_bramka": 0.486,
+    "remisy_na_progu": 1,
+    "wynik_min_max_po_remisach": [
+     94,
+     94
+    ]
+   }
+  }
+ },
+ "zgodnosc_sedziow_bez_A0": "81/89"
+}
